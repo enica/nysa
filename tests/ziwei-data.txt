@@ -1,0 +1,396 @@
+{
+  "astrologyChart": {
+    "basicInfo": {
+      "name": "",
+      "gender": "male",
+      "birthTime": {
+        "gregorian": "2025-12-01 14:30",
+        "lunar": "乙巳年十月十一未时",
+        "hour": "未时"
+      },
+      "eightCharacters": {
+        "yearPillar": "乙巳",
+        "monthPillar": "丁亥",
+        "dayPillar": "甲辰",
+        "hourPillar": "辛未"
+      }
+    },
+    
+    "palaceSystem": {
+      "twelvePalaces": [
+        {
+          "palaceName": "命宫",
+          "palaceNameEn": "Life Palace",
+          "palaceNumber": 1,
+          "earthlyBranch": "戌",
+          "heavenlyStem": "戊",
+          "mainStars": ["廉贞", "天府"],
+          "secondaryStars": ["文昌", "文曲"],
+          "miscellaneousStars": ["天钺"],
+          "majorPeriod": "4-13岁",
+          "fourTransformations": ["文昌化忌"]
+        },
+        {
+          "palaceName": "兄弟宫",
+          "palaceNameEn": "Siblings Palace",
+          "palaceNumber": 2,
+          "earthlyBranch": "亥",
+          "heavenlyStem": "己",
+          "mainStars": ["太阴"],
+          "secondaryStars": ["右弼", "禄存", "擎羊"],
+          "miscellaneousStars": ["天马"],
+          "majorPeriod": "14-23岁",
+          "fourTransformations": []
+        },
+        {
+          "palaceName": "夫妻宫",
+          "palaceNameEn": "Marriage Palace",
+          "palaceNumber": 3,
+          "earthlyBranch": "子",
+          "heavenlyStem": "庚",
+          "mainStars": ["贪狼"],
+          "secondaryStars": ["陀罗"],
+          "miscellaneousStars": ["天姚", "红鸾", "咸池"],
+          "majorPeriod": "24-33岁",
+          "fourTransformations": []
+        },
+        {
+          "palaceName": "子女宫",
+          "palaceNameEn": "Children Palace",
+          "palaceNumber": 4,
+          "earthlyBranch": "丑",
+          "heavenlyStem": "辛",
+          "mainStars": ["天同", "巨门"],
+          "secondaryStars": ["左辅"],
+          "miscellaneousStars": ["天哭"],
+          "majorPeriod": "34-43岁",
+          "fourTransformations": ["天同化禄", "巨门化权"]
+        },
+        {
+          "palaceName": "财帛宫",
+          "palaceNameEn": "Wealth Palace",
+          "palaceNumber": 5,
+          "earthlyBranch": "寅",
+          "heavenlyStem": "壬",
+          "mainStars": ["武曲", "天相"],
+          "secondaryStars": ["火星", "铃星"],
+          "miscellaneousStars": ["天厨"],
+          "majorPeriod": "44-53岁",
+          "fourTransformations": []
+        },
+        {
+          "palaceName": "疾厄宫",
+          "palaceNameEn": "Health Palace",
+          "palaceNumber": 6,
+          "earthlyBranch": "卯",
+          "heavenlyStem": "癸",
+          "mainStars": ["太阳", "天梁"],
+          "secondaryStars": ["地劫"],
+          "miscellaneousStars": ["天喜"],
+          "majorPeriod": "54-63岁",
+          "fourTransformations": []
+        },
+        {
+          "palaceName": "迁移宫",
+          "palaceNameEn": "Travel Palace",
+          "palaceNumber": 7,
+          "earthlyBranch": "辰",
+          "heavenlyStem": "甲",
+          "mainStars": ["七杀"],
+          "secondaryStars": ["天魁"],
+          "miscellaneousStars": ["华盖"],
+          "majorPeriod": "64-73岁",
+          "fourTransformations": ["太阳化忌"]
+        },
+        {
+          "palaceName": "交友宫",
+          "palaceNameEn": "Friends Palace",
+          "palaceNumber": 8,
+          "earthlyBranch": "巳",
+          "heavenlyStem": "乙",
+          "mainStars": ["天机"],
+          "secondaryStars": ["天钺"],
+          "miscellaneousStars": ["天寿"],
+          "majorPeriod": "74-83岁",
+          "fourTransformations": ["天机化禄", "天梁化权"]
+        },
+        {
+          "palaceName": "官禄宫",
+          "palaceNameEn": "Career Palace",
+          "palaceNumber": 9,
+          "earthlyBranch": "午",
+          "heavenlyStem": "丙",
+          "mainStars": ["紫微"],
+          "secondaryStars": ["地空"],
+          "miscellaneousStars": ["龙池", "凤阁"],
+          "majorPeriod": "84-93岁",
+          "fourTransformations": ["廉贞化忌"]
+        },
+        {
+          "palaceName": "田宅宫",
+          "palaceNameEn": "Property Palace",
+          "palaceNumber": 10,
+          "earthlyBranch": "未",
+          "heavenlyStem": "丁",
+          "mainStars": ["天机", "天梁"],
+          "secondaryStars": [],
+          "miscellaneousStars": ["三台", "八座"],
+          "majorPeriod": "94-103岁",
+          "fourTransformations": ["太阴化忌"]
+        },
+        {
+          "palaceName": "福德宫",
+          "palaceNameEn": "Blessings Palace",
+          "palaceNumber": 11,
+          "earthlyBranch": "申",
+          "heavenlyStem": "戊",
+          "mainStars": ["破军"],
+          "secondaryStars": ["文曲"],
+          "miscellaneousStars": ["天福"],
+          "majorPeriod": "104-113岁",
+          "fourTransformations": ["贪狼化忌"]
+        },
+        {
+          "palaceName": "父母宫",
+          "palaceNameEn": "Parents Palace",
+          "palaceNumber": 12,
+          "earthlyBranch": "酉",
+          "heavenlyStem": "己",
+          "mainStars": ["廉贞", "天府"],
+          "secondaryStars": ["文昌", "左辅"],
+          "miscellaneousStars": ["天贵"],
+          "majorPeriod": "114-123岁",
+          "fourTransformations": ["武曲化科"]
+        }
+      ],
+      
+      "bodyPalace": {
+        "locatedPalace": "迁移宫",
+        "earthlyBranch": "辰"
+      }
+    },
+    
+    "starSystem": {
+      "mainStars": [
+        {
+          "starName": "廉贞",
+          "starNameEn": "Upright Star",
+          "fiveElements": "火",
+          "brightness": "平",
+          "locatedPalace": "命宫"
+        },
+        {
+          "starName": "天府",
+          "starNameEn": "Heavenly Mansion",
+          "fiveElements": "土",
+          "brightness": "庙",
+          "locatedPalace": "命宫"
+        },
+        {
+          "starName": "太阴",
+          "starNameEn": "Lunar Star",
+          "fiveElements": "水",
+          "brightness": "庙",
+          "locatedPalace": "兄弟宫"
+        },
+        {
+          "starName": "贪狼",
+          "starNameEn": "Wolf Star",
+          "fiveElements": "水木",
+          "brightness": "平",
+          "locatedPalace": "夫妻宫"
+        },
+        {
+          "starName": "天同",
+          "starNameEn": "Harmony Star",
+          "fiveElements": "水",
+          "brightness": "庙",
+          "locatedPalace": "子女宫"
+        },
+        {
+          "starName": "巨门",
+          "starNameEn": "Dark Gate",
+          "fiveElements": "水",
+          "brightness": "平",
+          "locatedPalace": "子女宫"
+        },
+        {
+          "starName": "武曲",
+          "starNameEn": "Martial Star",
+          "fiveElements": "金",
+          "brightness": "平",
+          "locatedPalace": "财帛宫"
+        },
+        {
+          "starName": "天相",
+          "starNameEn": "Prime Minister",
+          "fiveElements": "水",
+          "brightness": "庙",
+          "locatedPalace": "财帛宫"
+        },
+        {
+          "starName": "太阳",
+          "starNameEn": "Solar Star",
+          "fiveElements": "火",
+          "brightness": "庙",
+          "locatedPalace": "疾厄宫"
+        },
+        {
+          "starName": "天梁",
+          "starNameEn": "Heavenly Beam",
+          "fiveElements": "土",
+          "brightness": "庙",
+          "locatedPalace": "疾厄宫"
+        },
+        {
+          "starName": "七杀",
+          "starNameEn": "Seven Killings",
+          "fiveElements": "金",
+          "brightness": "庙",
+          "locatedPalace": "迁移宫"
+        },
+        {
+          "starName": "天机",
+          "starNameEn": "Heavenly Pivot",
+          "fiveElements": "木",
+          "brightness": "旺",
+          "locatedPalace": "交友宫"
+        },
+        {
+          "starName": "紫微",
+          "starNameEn": "Purple Emperor",
+          "fiveElements": "土",
+          "brightness": "庙",
+          "locatedPalace": "官禄宫"
+        },
+        {
+          "starName": "破军",
+          "starNameEn": "Army Breaker",
+          "fiveElements": "水",
+          "brightness": "旺",
+          "locatedPalace": "福德宫"
+        }
+      ],
+      
+      "fourTransformations": {
+        "transformationLuo": ["天机"],
+        "transformationQuan": ["天梁"],
+        "transformationKe": ["武曲"],
+        "transformationJi": ["太阴"]
+      }
+    },
+    
+    "specialPatterns": [
+      {
+        "patternName": "廉府同宫格",
+        "patternNameEn": "Upright Star with Heavenly Mansion Pattern",
+        "conditions": ["廉贞天府同守命宫", "文昌文曲同宫"],
+        "nature": "auspicious"
+      },
+      {
+        "patternName": "禄马交驰格",
+        "patternNameEn": "Wealth and Horse Galloping Pattern",
+        "conditions": ["禄存与天马在兄弟宫", "禄马同宫"],
+        "nature": "auspicious"
+      },
+      {
+        "patternName": "日月反背格",
+        "patternNameEn": "Sun and Moon Reversed Pattern",
+        "conditions": ["太阳在疾厄宫", "太阴在兄弟宫", "日月皆不在三方四正"],
+        "nature": "mixed"
+      }
+    ],
+    
+    "fortuneSystem": {
+      "majorPeriods": [
+        {
+          "periodNumber": 1,
+          "ageRange": "4-13岁",
+          "locatedPalace": "命宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 2,
+          "ageRange": "14-23岁",
+          "locatedPalace": "兄弟宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 3,
+          "ageRange": "24-33岁",
+          "locatedPalace": "夫妻宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 4,
+          "ageRange": "34-43岁",
+          "locatedPalace": "子女宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 5,
+          "ageRange": "44-53岁",
+          "locatedPalace": "财帛宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 6,
+          "ageRange": "54-63岁",
+          "locatedPalace": "疾厄宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 7,
+          "ageRange": "64-73岁",
+          "locatedPalace": "迁移宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 8,
+          "ageRange": "74-83岁",
+          "locatedPalace": "交友宫",
+          "transformations": ["天机化禄", "天梁化权"]
+        },
+        {
+          "periodNumber": 9,
+          "ageRange": "84-93岁",
+          "locatedPalace": "官禄宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 10,
+          "ageRange": "94-103岁",
+          "locatedPalace": "田宅宫",
+          "transformations": ["太阴化忌"]
+        },
+        {
+          "periodNumber": 11,
+          "ageRange": "104-113岁",
+          "locatedPalace": "福德宫",
+          "transformations": []
+        },
+        {
+          "periodNumber": 12,
+          "ageRange": "114-123岁",
+          "locatedPalace": "父母宫",
+          "transformations": ["武曲化科"]
+        }
+      ],
+    },
+    
+    "fiveElementsBoard": {
+      "boardNumber": "水二局",
+      "nayin": "覆灯火"
+    },
+    
+    "lifeMaster": {
+      "starName": "天相",
+      "locatedPalace": "财帛宫"
+    },
+    
+    "bodyMaster": {
+      "starName": "天梁",
+      "locatedPalace": "疾厄宫"
+    }
+  }
+}
